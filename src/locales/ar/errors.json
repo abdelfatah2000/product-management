@@ -1,0 +1,17 @@
+{
+  "user_exists": "المستخدم موجود بالفعل بهذا البريد الإلكتروني",
+  "entity_with_field_exists": "{{entity}} ب{{field}} '{{value}}' موجود بالفعل",
+  "entity_not_found": "{{entity}} غير موجود",
+  "unique_violation": "{{detail}}",
+  "foreign_key_violation": "{{detail}}",
+  "token_required": "يجب أن يكون لديك رمز توثيق",
+  "token_invalid": "رمز التوثيق غير صالح",
+  "token_expired": "رمز التوثيق قد انتهى",
+  "access_denied": "ليس لديك صلاحية للوصول إلى هذه الصفحة",
+  "insufficient_permissions": "ليس لديك صلاحية لتنفيذ هذه العملية",
+  "discount_price_invalid": "يجب أن يكون سعر الخصم أقل من السعر الأصلي",
+  "validation_error": "خطأ في التحقق من صحة البيانات",
+  "route_not_found": "المسار غير موجود: {{route}}",
+  "internal_server_error": "خطأ في الخادم الداخلي",
+  "entity_already_exists": "{{entity}} موجود بالفعل"
+}

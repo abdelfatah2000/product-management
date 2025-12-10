@@ -1,0 +1,56 @@
+{
+  "email": {
+    "required": "Email is required",
+    "invalid": "Please provide a valid email address"
+  },
+  "password": {
+    "required": "Password is required",
+    "min": "Password must be at least {{min}} characters long"
+  },
+  "refreshToken": {
+    "required": "Refresh token is required"
+  },
+  "sku": {
+    "required": "SKU is required",
+    "min": "SKU must be at least {{min}} characters",
+    "max": "SKU must not exceed {{max}} characters",
+    "pattern": "SKU must be alphanumeric (A-Z, a-z, 0-9, hyphens, underscores)",
+    "forbidden": "SKU cannot be updated"
+  },
+  "name": {
+    "required": "Name is required",
+    "min": "Name must be at least {{min}} characters",
+    "max": "Name must not exceed {{max}} characters"
+  },
+  "description": {
+    "max": "Description must not exceed {{max}} characters"
+  },
+  "category": {
+    "required": "Category is required",
+    "min": "Category must be at least {{min}} characters",
+    "max": "Category must not exceed {{max}} characters"
+  },
+  "type": {
+    "required": "Type is required",
+    "invalid": "Type must be exactly \"public\" or \"private\""
+  },
+  "price": {
+    "required": "Price is required",
+    "invalid": "Price must be a number",
+    "positive": "Price must be a positive number greater than 0"
+  },
+  "discountPrice": {
+    "invalid": "Discount price must be a number",
+    "min": "Discount price must be greater than or equal to {{min}}",
+    "lessThanPrice": "Discount price must be strictly less than price"
+  },
+  "quantity": {
+    "required": "Quantity is required",
+    "invalid": "Quantity must be a number",
+    "integer": "Quantity must be an integer",
+    "min": "Quantity must be a non-negative integer"
+  },
+  "update": {
+    "minFields": "At least one field must be provided for update"
+  }
+}

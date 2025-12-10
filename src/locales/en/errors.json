@@ -1,0 +1,17 @@
+{
+  "user_exists": "User already exists with this email",
+  "entity_with_field_exists": "{{entity}} with {{field}} '{{value}}' already exists",
+  "entity_not_found": "{{entity}} not found",
+  "unique_violation": "{{detail}}",
+  "foreign_key_violation": "{{detail}}",
+  "token_required": "Token is required",
+  "token_invalid": "Token is invalid",
+  "token_expired": "Token expired",
+  "access_denied": "Access denied",
+  "insufficient_permissions": "You don't have permission to do this action",
+  "discount_price_invalid": "Discount price must be strictly less than price",
+  "validation_error": "Validation error",
+  "route_not_found": "Route not found: {{route}}",
+  "internal_server_error": "Internal server error",
+  "entity_already_exists": "{{entity}} already exists"
+}

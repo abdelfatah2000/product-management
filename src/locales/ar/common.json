@@ -1,0 +1,17 @@
+{
+  "fields": {
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "refreshToken": "رمز التحديث"
+  },
+  "entities": {
+    "user": "المستخدم",
+    "product": "المنتج",
+    "category": "الفئة",
+    "order": "الطلب",
+    "orderItem": "عنصر الطلب",
+    "payment": "الدفع",
+    "review": "المراجعة",
+    "rating": "التقييم"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "user_registered_successfully": "تم تسجيل المستخدم بنجاح",
+  "user_logged_in_successfully": "تم تسجيل الدخول بنجاح",
+  "user_logged_out_successfully": "تم تسجيل الخروج بنجاح",
+  "invalid_credentials": "البريد الإلكتروني أو كلمة المرور غير صالحة",
+  "token_refreshed_successfully": "تم تحديث الرمز المرجعي بنجاح",
+  "admin_added_successfully": "تم إضافة المشرف بنجاح",
+  "product_created_successfully": "تم إنشاء المنتج بنجاح",
+  "products_retrieved_successfully": "تم استرجاع المنتجات بنجاح",
+  "product_retrieved_successfully": "تم استرجاع المنتج بنجاح",
+  "product_updated_successfully": "تم تحديث المنتج بنجاح",
+  "product_deleted_successfully": "تم حذف المنتج بنجاح",
+  "statistics_retrieved_successfully": "تم استرجاع الإحصائيات بنجاح"
+}

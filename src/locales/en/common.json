@@ -1,0 +1,17 @@
+{
+  "fields": {
+    "email": "Email",
+    "password": "Password",
+    "refreshToken": "Refresh Token"
+  },
+  "entities": {
+    "user": "User",
+    "product": "Product",
+    "category": "Category",
+    "order": "Order",
+    "orderItem": "Order Item",
+    "payment": "Payment",
+    "review": "Review",
+    "rating": "Rating"
+  }
+}

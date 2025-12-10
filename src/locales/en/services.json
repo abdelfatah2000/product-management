@@ -1,0 +1,14 @@
+{
+  "user_registered_successfully": "User registered successfully",
+  "user_logged_in_successfully": "User logged in successfully",
+  "user_logged_out_successfully": "User logged out successfully",
+  "invalid_credentials": "Invalid credentials",
+  "token_refreshed_successfully": "Token refreshed successfully",
+  "admin_added_successfully": "Admin added successfully",
+  "product_created_successfully": "Product created successfully",
+  "products_retrieved_successfully": "Products retrieved successfully",
+  "product_retrieved_successfully": "Product retrieved successfully",
+  "product_updated_successfully": "Product updated successfully",
+  "product_deleted_successfully": "Product deleted successfully",
+  "statistics_retrieved_successfully": "Statistics retrieved successfully"
+}
